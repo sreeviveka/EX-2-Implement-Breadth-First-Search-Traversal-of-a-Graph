@@ -77,12 +77,12 @@ Enter node: C
 Enter neighbors of C (comma separated): 
 
 Enter the starting node for BFS: A
+<img width="657" height="245" alt="image" src="https://github.com/user-attachments/assets/e566663a-4f3c-434c-8fca-c21536bc22e0" />
 
 ### Sample Output:
 
 BFS Traversal Order: ['A', 'B', 'C']
-
-<img width="675" height="221" alt="image" src="https://github.com/user-attachments/assets/4166a1dd-dc5a-4ed4-9a70-49e0b6170e09" />
+<img width="637" height="41" alt="image" src="https://github.com/user-attachments/assets/a6d80e5e-147d-4887-8042-f9102a0077ac" />
 
 ### Result:
 
