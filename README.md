@@ -1,8 +1,8 @@
 # EX-2: Implement-Breadth-First-Search-Traversal-of-a-Graph
 
-**Name:**
+**Name:** V.S SREE VIVEKA
 
-**Register Number:**
+**Register Number:** 2305001031
 
 ### Aim:
 To Implement Breadth First Search Traversal of a Graph using Python 3.
@@ -82,5 +82,8 @@ Enter the starting node for BFS: A
 
 BFS Traversal Order: ['A', 'B', 'C']
 
+<img width="675" height="221" alt="image" src="https://github.com/user-attachments/assets/4166a1dd-dc5a-4ed4-9a70-49e0b6170e09" />
 
 ### Result:
+
+Thus the given program was implemented and executed successfully
